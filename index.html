@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090e1b" />
+  <meta name="description" content="Samiun Ahmed Khan Hemal — Software Engineering student, aspiring software engineer, and technology enthusiast." />
+  <title>Samiun Ahmed Khan Hemal | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Hemal home"><span class="brand-mark">H</span><span>hemal<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & COLLABORATION</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Samiun Ahmed<br><span class="gradient-text">Khan Hemal.</span></h1>
+        <div class="role-line"><span class="role-prefix">I’m an aspiring</span> <span id="roleText">Software Engineer</span><span class="type-cursor">|</span></div>
+        <p class="hero-description">A Software Engineering student who enjoys turning ideas into useful digital experiences. I’m learning, building, and exploring the world of technology one project at a time.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="meta-icon">⌖</i> Bangladesh</span>
+          <span><i class="meta-icon">✳</i> Software Engineering</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card">
+          <div class="card-top"><span>PROFILE / 001</span><span class="card-live">● ONLINE</span></div>
+          <div class="avatar">
+            <img src="mal.jpeg" alt="Samiun Ahmed Khan Hemal">
+            <div class="avatar-orbit"></div>
+          </div>
+          <div class="hero-card-name">Samiun Ahmed Khan Hemal</div>
+          <div class="hero-card-role">SOFTWARE ENGINEERING STUDENT</div>
+          <div class="card-divider"></div>
+          <div class="code-lines">
+            <p><span class="code-purple">const</span> <span class="code-blue">focus</span> = [</p>
+            <p class="indent"><span class="code-green">"Build"</span>,</p>
+            <p class="indent"><span class="code-green">"Learn"</span>,</p>
+            <p class="indent"><span class="code-green">"Improve"</span></p>
+            <p>];</p>
+          </div>
+          <div class="card-bottom"><span>CREATIVITY × CODE</span><span>2026</span></div>
+        </div>
+        <div class="floating-chip chip-top">✦ Curious mind</div>
+        <div class="floating-chip chip-bottom"><span class="chip-pulse"></span> Always learning</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><p class="section-index">01 / ABOUT ME</p><h2>More than just<br><span class="muted-heading">writing code.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-lead reveal"><p class="large-copy">I’m a curious learner with a passion for <span class="accent-text">technology, problem-solving,</span> and creating things that make a difference.</p></div>
+          <div class="about-detail reveal"><p>Currently pursuing a Bachelor of Science in Software Engineering at Daffodil International University. I enjoy exploring programming, web development, and practical ways to turn concepts into working projects.</p><p>Beyond coding, I value communication, teamwork, and leadership. I believe consistent practice and a willingness to learn are the foundations of becoming a better engineer.</p><div class="about-facts"><div><strong>01</strong><span>Curiosity first</span></div><div><strong>02</strong><span>Learn by building</span></div><div><strong>03</strong><span>Grow together</span></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><p class="section-index">02 / TOOLKIT</p><h2>Skills & <span class="muted-heading">technologies.</span></h2><p class="section-subtitle">Tools I’ve worked with through coursework, practice, and projects. I’m continuously expanding this toolkit.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Core programming concepts and problem-solving.</p><div class="tags"><span>C</span><span>Java</span><span>JavaScript</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">⌁</div><h3>Web Development</h3><p>Building responsive interfaces and learning full-stack workflows.</p><div class="tags"><span>HTML</span><span>CSS</span><span>React</span><span>Node.js</span><span>Express</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">◈</div><h3>Data & Tools</h3><p>Working with data, version control, and development environments.</p><div class="tags"><span>MongoDB</span><span>Git</span><span>GitHub</span><span>VS Code</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>People Skills</h3><p>Collaborating with people and communicating ideas clearly.</p><div class="tags"><span>Communication</span><span>Leadership</span><span>Teamwork</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><p class="section-index">03 / SELECTED WORK</p><h2>Things I’ve <span class="muted-heading">built.</span></h2><p class="section-subtitle">A selection of academic and entrepreneurial projects. Some are evolving as I continue to learn.</p></div>
+        <div class="project-filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All projects</button><button class="filter-btn" data-filter="web">Web development</button><button class="filter-btn" data-filter="academic">Academic</button><button class="filter-btn" data-filter="venture">Venture</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured reveal" data-category="web">
+            <div class="project-art inventrex-art"><div class="art-grid"></div><div class="inventrex-mark">i<span>X</span></div><div class="art-label">INVENTORY / SYSTEM</div><div class="mock-dashboard"><div class="mock-bar"></div><div class="mock-row"><i></i><i></i><i></i></div><div class="mock-chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div>
+            <div class="project-content"><div class="project-meta"><span>01 — WEB APPLICATION</span><span class="project-status">IN DEVELOPMENT</span></div><h3>InventreX</h3><p>A Smart Inventory and Warehouse Automation System concept focused on real-time inventory, barcode tracking, time scheduling, and chatbot support.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>MongoDB</span></div><div class="project-foot"><span>Academic team project</span><span class="project-arrow">↗</span></div></div>
+          </article>
+          <article class="project-card reveal" data-category="academic">
+            <div class="project-art hospital-art"><div class="hospital-cross">+</div><div class="hospital-window"><span>HOSPITAL</span><strong>CARE<br>MANAGEMENT</strong><i></i><i></i><i></i></div><div class="art-label">ACADEMIC PROJECT</div></div>
+            <div class="project-content"><div class="project-meta"><span>02 — C PROJECT</span><span>ACADEMIC</span></div><h3>Hospital Management System</h3><p>A C programming capstone project exploring how software can organize basic hospital information and management workflows.</p><div class="tags"><span>C</span><span>Programming Fundamentals</span></div><div class="project-foot"><span>Coursework</span><span class="project-arrow">↗</span></div></div>
+          </article>
+          <article class="project-card reveal" data-category="venture">
+            <div class="project-art podsy-art"><div class="podsy-word">podsy<span>.</span></div><div class="podsy-case case-one"></div><div class="podsy-case case-two"></div><div class="art-label">ACCESSORIES / E-COMMERCE</div></div>
+            <div class="project-content"><div class="project-meta"><span>03 — E-COMMERCE VENTURE</span><span>CO-FOUNDER</span></div><h3>Podsy</h3><p>An e-commerce venture offering stylish and affordable AirPods cases and accessories, with hands-on experience in sourcing, pricing, marketing, and customer communication.</p><div class="tags"><span>Entrepreneurship</span><span>Marketing</span><span>Operations</span></div><div class="project-foot"><span>Business experience</span><span class="project-arrow">↗</span></div></div>
+          </article>
+        </div>
+        <p class="project-note">Project descriptions reflect learning and work completed to date. More details and live demos can be added as projects are published.</p>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-heading reveal"><p class="section-index">04 / MY JOURNEY</p><h2>Learning is a <span class="muted-heading">continuous process.</span></h2></div>
+        <div class="journey-grid">
+          <div class="timeline reveal">
+            <div class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">2025 — PRESENT</p><h3>Daffodil International University</h3><p class="timeline-role">B.Sc. in Software Engineering</p><p class="timeline-copy">Building a foundation in software development, programming, algorithms, and engineering practices.</p></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">2023 — 2024</p><h3>Notre Dame College, Mymensingh</h3><p class="timeline-role">Higher Secondary Education</p></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><p class="timeline-date">2022</p><h3>Palash High School</h3><p class="timeline-role">Secondary Education</p></div>
+          </div>
+          <div class="leadership-card reveal"><p class="section-index">LEADERSHIP & INVOLVEMENT</p><div class="leadership-entry"><span class="leadership-symbol">✳</span><div><h3>President</h3><p>Notre Dame College ICT Club</p></div></div><div class="leadership-entry"><span class="leadership-symbol">⌁</span><div><h3>Joint Secretary</h3><p>BAF Shaheen College Shamshernagar ICT Club</p></div></div><div class="leadership-quote">“Good leadership starts with listening, learning, and helping others grow.”</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-orb"></div>
+          <p class="section-index">05 / GET IN TOUCH</p>
+          <h2>Have an idea?<br><span class="gradient-text">Let’s build it.</span></h2>
+          <p class="contact-copy">I’m open to learning opportunities, collaborations, and conversations about technology and creative ideas.</p>
+          <a class="button button-primary" href="mailto:hemalsamiun@gmail.com">Say hello <span>↗</span></a>
+          <div class="contact-details"><a href="mailto:hemalsamiun@gmail.com">hemalsamiun@gmail.com</a><a href="https://wa.me/8801716967482" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">H</span><span>hemal<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity. © <span id="year"></span> Samiun Ahmed Khan Hemal.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+</body>
+</html>
